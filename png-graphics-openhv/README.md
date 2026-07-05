@@ -84,8 +84,8 @@ As a reference, I selected a 35 x 44 rectangle of pixels in the screenshot below
 ![](img/frame_size.png)
 
 As the yaml says, there are 18 frames in the image, two rows of 9
+- The frames seem to be numbered from left to right, then down. So that means the first frame on the top left is frame 0, and the first frame of the 2nd row is frame 9.
 - TODO: I'm not sure if there's any particular way the engine expects frames to be laid out in the image, like could it have been 3 rows of six? 
-- TODO: Mention whether frames go `left->right`, then down, or `up->down` then right 
 
 ## Writing offsets into a png file
 
